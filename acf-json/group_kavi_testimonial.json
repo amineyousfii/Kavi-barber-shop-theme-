@@ -1,0 +1,76 @@
+{
+    "key": "group_kavi_testimonial",
+    "title": "Testimonial",
+    "fields": [
+        {
+            "key": "field_kavi_testimonial_quote",
+            "label": "What they said",
+            "name": "quote",
+            "type": "textarea",
+            "rows": 4,
+            "required": 1,
+            "new_lines": ""
+        },
+        {
+            "key": "field_kavi_testimonial_quote_pt",
+            "label": "Portuguese: translation",
+            "name": "quote_pt",
+            "type": "textarea",
+            "instructions": "Shown on Portuguese pages and marked as a translation. Leave empty to show the original words.",
+            "rows": 4,
+            "new_lines": ""
+        },
+        {
+            "key": "field_kavi_testimonial_rating",
+            "label": "Stars",
+            "name": "rating",
+            "type": "number",
+            "default_value": 5,
+            "min": 1,
+            "max": 5,
+            "step": 1,
+            "wrapper": {
+                "width": "50",
+                "class": "",
+                "id": ""
+            }
+        },
+        {
+            "key": "field_kavi_testimonial_source",
+            "label": "Where it was left",
+            "name": "source",
+            "type": "select",
+            "choices": {
+                "google": "Google",
+                "website": "This website",
+                "shop": "In the shop"
+            },
+            "default_value": "website",
+            "return_format": "array",
+            "wrapper": {
+                "width": "50",
+                "class": "",
+                "id": ""
+            }
+        }
+    ],
+    "location": [
+        [
+            {
+                "param": "post_type",
+                "operator": "==",
+                "value": "kavi_testimonial"
+            }
+        ]
+    ],
+    "menu_order": 0,
+    "position": "normal",
+    "style": "default",
+    "label_placement": "top",
+    "instruction_placement": "label",
+    "hide_on_screen": "",
+    "active": true,
+    "description": "",
+    "show_in_rest": 1,
+    "modified": 1797533676
+}

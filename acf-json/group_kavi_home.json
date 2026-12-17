@@ -1,0 +1,243 @@
+{
+    "key": "group_kavi_home",
+    "title": "Home page",
+    "fields": [
+        {
+            "key": "field_kavi_home_tab_hero",
+            "label": "Slideshow",
+            "name": "",
+            "type": "tab",
+            "placement": "left"
+        },
+        {
+            "key": "field_kavi_hero_slides",
+            "label": "Slides",
+            "name": "hero_slides",
+            "type": "repeater",
+            "instructions": "These are the large photos at the top of the home page. Drag rows to change the order.",
+            "layout": "block",
+            "button_label": "Add slide",
+            "min": 1,
+            "max": 6,
+            "collapsed": "field_kavi_slide_headline",
+            "sub_fields": [
+                {
+                    "key": "field_kavi_slide_image",
+                    "label": "Photo",
+                    "name": "image",
+                    "type": "image",
+                    "return_format": "id",
+                    "preview_size": "medium",
+                    "required": 1,
+                    "wrapper": {
+                        "width": "35",
+                        "class": "",
+                        "id": ""
+                    },
+                    "instructions": "Landscape or portrait, at least 2000 pixels wide."
+                },
+                {
+                    "key": "field_kavi_slide_headline",
+                    "label": "Headline",
+                    "name": "headline",
+                    "type": "text",
+                    "required": 1,
+                    "maxlength": 60,
+                    "wrapper": {
+                        "width": "65",
+                        "class": "",
+                        "id": ""
+                    }
+                },
+                {
+                    "key": "field_kavi_slide_headline_pt",
+                    "label": "Portuguese: headline",
+                    "name": "headline_pt",
+                    "type": "text",
+                    "instructions": "Leave empty to show the English text.",
+                    "maxlength": 60,
+                    "wrapper": {
+                        "width": "50",
+                        "class": "",
+                        "id": ""
+                    }
+                },
+                {
+                    "key": "field_kavi_slide_button_pt",
+                    "label": "Portuguese: button text",
+                    "name": "button_label_pt",
+                    "type": "text",
+                    "instructions": "Leave empty to show the English text.",
+                    "maxlength": 30,
+                    "wrapper": {
+                        "width": "50",
+                        "class": "",
+                        "id": ""
+                    }
+                },
+                {
+                    "key": "field_kavi_slide_text",
+                    "label": "Smaller text",
+                    "name": "text",
+                    "type": "textarea",
+                    "rows": 2,
+                    "maxlength": 160,
+                    "new_lines": "",
+                    "wrapper": {
+                        "width": "50",
+                        "class": "",
+                        "id": ""
+                    }
+                },
+                {
+                    "key": "field_kavi_slide_text_pt",
+                    "label": "Portuguese: smaller text",
+                    "name": "text_pt",
+                    "type": "textarea",
+                    "instructions": "Leave empty to show the English text.",
+                    "rows": 2,
+                    "maxlength": 180,
+                    "new_lines": "",
+                    "wrapper": {
+                        "width": "50",
+                        "class": "",
+                        "id": ""
+                    }
+                },
+                {
+                    "key": "field_kavi_slide_link",
+                    "label": "Page it links to",
+                    "name": "link_page",
+                    "type": "post_object",
+                    "post_type": [
+                        "page"
+                    ],
+                    "return_format": "id",
+                    "ui": 1,
+                    "required": 1,
+                    "wrapper": {
+                        "width": "35",
+                        "class": "",
+                        "id": ""
+                    }
+                },
+                {
+                    "key": "field_kavi_slide_button",
+                    "label": "Button text",
+                    "name": "button_label",
+                    "type": "text",
+                    "default_value": "Book your chair",
+                    "maxlength": 30,
+                    "wrapper": {
+                        "width": "35",
+                        "class": "",
+                        "id": ""
+                    }
+                },
+                {
+                    "key": "field_kavi_slide_focus",
+                    "label": "Part of the photo to keep in view",
+                    "name": "focus",
+                    "type": "select",
+                    "choices": {
+                        "center": "Centre",
+                        "top": "Top",
+                        "bottom": "Bottom",
+                        "left": "Left",
+                        "right": "Right"
+                    },
+                    "default_value": "center",
+                    "return_format": "value",
+                    "wrapper": {
+                        "width": "30",
+                        "class": "",
+                        "id": ""
+                    }
+                }
+            ]
+        },
+        {
+            "key": "field_kavi_hero_seconds",
+            "label": "Seconds per slide",
+            "name": "hero_seconds",
+            "type": "number",
+            "default_value": 7,
+            "min": 4,
+            "max": 20,
+            "step": 1
+        },
+        {
+            "key": "field_kavi_home_tab_about",
+            "label": "About us",
+            "name": "",
+            "type": "tab",
+            "placement": "left"
+        },
+        {
+            "key": "field_kavi_home_about_heading",
+            "label": "Heading",
+            "name": "about_heading",
+            "type": "text",
+            "default_value": "Kavi is the barber. It is also the Hindi word for poet."
+        },
+        {
+            "key": "field_kavi_home_about_heading_pt",
+            "label": "Portuguese: heading",
+            "name": "about_heading_pt",
+            "type": "text",
+            "instructions": "Leave empty to show the English text."
+        },
+        {
+            "key": "field_kavi_home_about_text",
+            "label": "Text",
+            "name": "about_text",
+            "type": "textarea",
+            "rows": 6,
+            "new_lines": "wpautop",
+            "wrapper": {
+                "width": "50",
+                "class": "",
+                "id": ""
+            }
+        },
+        {
+            "key": "field_kavi_home_about_text_pt",
+            "label": "Portuguese: text",
+            "name": "about_text_pt",
+            "type": "textarea",
+            "instructions": "Leave empty to show the English text.",
+            "rows": 6,
+            "new_lines": "wpautop",
+            "wrapper": {
+                "width": "50",
+                "class": "",
+                "id": ""
+            }
+        }
+    ],
+    "location": [
+        [
+            {
+                "param": "page_type",
+                "operator": "==",
+                "value": "front_page"
+            }
+        ]
+    ],
+    "menu_order": 0,
+    "position": "normal",
+    "style": "default",
+    "label_placement": "top",
+    "instruction_placement": "label",
+    "hide_on_screen": [
+        "the_content",
+        "excerpt",
+        "discussion",
+        "comments",
+        "featured_image"
+    ],
+    "active": true,
+    "description": "",
+    "show_in_rest": 1,
+    "modified": 1797533676
+}

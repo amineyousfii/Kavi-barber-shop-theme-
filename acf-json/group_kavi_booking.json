@@ -1,0 +1,151 @@
+{
+    "key": "group_kavi_booking",
+    "title": "Appointment",
+    "fields": [
+        {
+            "key": "field_kavi_booking_date",
+            "label": "Day",
+            "name": "booking_date",
+            "type": "date_picker",
+            "display_format": "l j F Y",
+            "return_format": "Y-m-d",
+            "first_day": 1,
+            "required": 1,
+            "wrapper": {
+                "width": "34",
+                "class": "",
+                "id": ""
+            }
+        },
+        {
+            "key": "field_kavi_booking_time",
+            "label": "Time",
+            "name": "booking_time",
+            "type": "time_picker",
+            "display_format": "H:i",
+            "return_format": "H:i",
+            "required": 1,
+            "wrapper": {
+                "width": "33",
+                "class": "",
+                "id": ""
+            }
+        },
+        {
+            "key": "field_kavi_booking_status",
+            "label": "Status",
+            "name": "booking_status",
+            "type": "select",
+            "choices": {
+                "pending": "Waiting for confirmation",
+                "confirmed": "Confirmed",
+                "done": "Done",
+                "no_show": "Did not come",
+                "cancelled": "Cancelled"
+            },
+            "default_value": "confirmed",
+            "return_format": "value",
+            "required": 1,
+            "wrapper": {
+                "width": "33",
+                "class": "",
+                "id": ""
+            },
+            "instructions": "Confirming or cancelling here emails the customer."
+        },
+        {
+            "key": "field_kavi_booking_service",
+            "label": "Service",
+            "name": "booking_service",
+            "type": "post_object",
+            "post_type": [
+                "kavi_service"
+            ],
+            "return_format": "id",
+            "ui": 1,
+            "required": 1,
+            "wrapper": {
+                "width": "67",
+                "class": "",
+                "id": ""
+            }
+        },
+        {
+            "key": "field_kavi_booking_duration",
+            "label": "Length in minutes",
+            "name": "booking_duration",
+            "type": "number",
+            "min": 5,
+            "max": 240,
+            "step": 5,
+            "append": "min",
+            "wrapper": {
+                "width": "33",
+                "class": "",
+                "id": ""
+            },
+            "instructions": "Leave empty to use the length of the service."
+        },
+        {
+            "key": "field_kavi_booking_name",
+            "label": "Customer name",
+            "name": "booking_name",
+            "type": "text",
+            "required": 1,
+            "wrapper": {
+                "width": "34",
+                "class": "",
+                "id": ""
+            }
+        },
+        {
+            "key": "field_kavi_booking_phone",
+            "label": "Phone",
+            "name": "booking_phone",
+            "type": "text",
+            "wrapper": {
+                "width": "33",
+                "class": "",
+                "id": ""
+            }
+        },
+        {
+            "key": "field_kavi_booking_email",
+            "label": "Email",
+            "name": "booking_email",
+            "type": "email",
+            "wrapper": {
+                "width": "33",
+                "class": "",
+                "id": ""
+            }
+        },
+        {
+            "key": "field_kavi_booking_note",
+            "label": "Note",
+            "name": "booking_note",
+            "type": "textarea",
+            "rows": 3,
+            "new_lines": ""
+        }
+    ],
+    "location": [
+        [
+            {
+                "param": "post_type",
+                "operator": "==",
+                "value": "kavi_booking"
+            }
+        ]
+    ],
+    "menu_order": 0,
+    "position": "acf_after_title",
+    "style": "default",
+    "label_placement": "top",
+    "instruction_placement": "label",
+    "hide_on_screen": "",
+    "active": true,
+    "description": "",
+    "show_in_rest": 0,
+    "modified": 1797533676
+}

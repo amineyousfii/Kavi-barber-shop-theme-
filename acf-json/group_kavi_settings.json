@@ -1,0 +1,611 @@
+{
+    "key": "group_kavi_settings",
+    "title": "Shop settings",
+    "fields": [
+        {
+            "key": "field_kavi_set_tab_shop",
+            "label": "Shop details",
+            "name": "",
+            "type": "tab",
+            "placement": "left"
+        },
+        {
+            "key": "field_kavi_opt_phone",
+            "label": "Phone",
+            "name": "phone",
+            "type": "text",
+            "default_value": "920 331 741",
+            "wrapper": {
+                "width": "50",
+                "class": "",
+                "id": ""
+            }
+        },
+        {
+            "key": "field_kavi_opt_email",
+            "label": "Email shown on the website",
+            "name": "email",
+            "type": "email",
+            "wrapper": {
+                "width": "50",
+                "class": "",
+                "id": ""
+            },
+            "instructions": "Leave empty to show none."
+        },
+        {
+            "key": "field_kavi_opt_street",
+            "label": "Street",
+            "name": "street",
+            "type": "text",
+            "default_value": "Rua de Alcântara 29C",
+            "wrapper": {
+                "width": "50",
+                "class": "",
+                "id": ""
+            }
+        },
+        {
+            "key": "field_kavi_opt_city",
+            "label": "Postcode and city",
+            "name": "city",
+            "type": "text",
+            "default_value": "1300-162 Lisboa",
+            "wrapper": {
+                "width": "50",
+                "class": "",
+                "id": ""
+            }
+        },
+        {
+            "key": "field_kavi_opt_lat",
+            "label": "Map latitude",
+            "name": "lat",
+            "type": "text",
+            "default_value": "38.7060402",
+            "wrapper": {
+                "width": "50",
+                "class": "",
+                "id": ""
+            }
+        },
+        {
+            "key": "field_kavi_opt_lng",
+            "label": "Map longitude",
+            "name": "lng",
+            "type": "text",
+            "default_value": "-9.175719",
+            "wrapper": {
+                "width": "50",
+                "class": "",
+                "id": ""
+            }
+        },
+        {
+            "key": "field_kavi_opt_instagram",
+            "label": "Instagram link",
+            "name": "instagram",
+            "type": "url",
+            "wrapper": {
+                "width": "50",
+                "class": "",
+                "id": ""
+            }
+        },
+        {
+            "key": "field_kavi_opt_google_url",
+            "label": "Google Maps listing",
+            "name": "google_url",
+            "type": "url",
+            "default_value": "https://www.google.com/maps/search/?api=1&query=Barber+shop+professional+indian+of+kavi+kavi+R.+de+Alc%C3%A2ntara+29C+Lisboa",
+            "wrapper": {
+                "width": "50",
+                "class": "",
+                "id": ""
+            }
+        },
+        {
+            "key": "field_kavi_opt_rating",
+            "label": "Google rating",
+            "name": "rating",
+            "type": "number",
+            "default_value": 4.6,
+            "min": 1,
+            "max": 5,
+            "step": "0.1",
+            "wrapper": {
+                "width": "50",
+                "class": "",
+                "id": ""
+            },
+            "instructions": "Update these two when your Google rating changes."
+        },
+        {
+            "key": "field_kavi_opt_reviews",
+            "label": "Number of Google reviews",
+            "name": "reviews",
+            "type": "number",
+            "default_value": 52,
+            "min": 0,
+            "step": 1,
+            "wrapper": {
+                "width": "50",
+                "class": "",
+                "id": ""
+            }
+        },
+        {
+            "key": "field_kavi_set_tab_hours",
+            "label": "Opening hours",
+            "name": "",
+            "type": "tab",
+            "placement": "left"
+        },
+        {
+            "key": "field_kavi_hours_note",
+            "label": "About opening hours",
+            "name": "",
+            "type": "message",
+            "message": "The booking calendar only offers times inside these hours.",
+            "new_lines": "wpautop"
+        },
+        {
+            "key": "field_kavi_hours_mon",
+            "label": "Monday",
+            "name": "hours_mon",
+            "type": "group",
+            "layout": "table",
+            "sub_fields": [
+                {
+                    "key": "field_kavi_hours_mon_open",
+                    "label": "Open",
+                    "name": "open",
+                    "type": "true_false",
+                    "ui": 1,
+                    "default_value": 1
+                },
+                {
+                    "key": "field_kavi_hours_mon_from",
+                    "label": "From",
+                    "name": "from",
+                    "type": "time_picker",
+                    "display_format": "H:i",
+                    "return_format": "H:i",
+                    "default_value": "08:00:00"
+                },
+                {
+                    "key": "field_kavi_hours_mon_to",
+                    "label": "Until",
+                    "name": "to",
+                    "type": "time_picker",
+                    "display_format": "H:i",
+                    "return_format": "H:i",
+                    "default_value": "20:00:00"
+                }
+            ]
+        },
+        {
+            "key": "field_kavi_hours_tue",
+            "label": "Tuesday",
+            "name": "hours_tue",
+            "type": "group",
+            "layout": "table",
+            "sub_fields": [
+                {
+                    "key": "field_kavi_hours_tue_open",
+                    "label": "Open",
+                    "name": "open",
+                    "type": "true_false",
+                    "ui": 1,
+                    "default_value": 0
+                },
+                {
+                    "key": "field_kavi_hours_tue_from",
+                    "label": "From",
+                    "name": "from",
+                    "type": "time_picker",
+                    "display_format": "H:i",
+                    "return_format": "H:i",
+                    "default_value": "08:00:00"
+                },
+                {
+                    "key": "field_kavi_hours_tue_to",
+                    "label": "Until",
+                    "name": "to",
+                    "type": "time_picker",
+                    "display_format": "H:i",
+                    "return_format": "H:i",
+                    "default_value": "20:00:00"
+                }
+            ]
+        },
+        {
+            "key": "field_kavi_hours_wed",
+            "label": "Wednesday",
+            "name": "hours_wed",
+            "type": "group",
+            "layout": "table",
+            "sub_fields": [
+                {
+                    "key": "field_kavi_hours_wed_open",
+                    "label": "Open",
+                    "name": "open",
+                    "type": "true_false",
+                    "ui": 1,
+                    "default_value": 1
+                },
+                {
+                    "key": "field_kavi_hours_wed_from",
+                    "label": "From",
+                    "name": "from",
+                    "type": "time_picker",
+                    "display_format": "H:i",
+                    "return_format": "H:i",
+                    "default_value": "08:00:00"
+                },
+                {
+                    "key": "field_kavi_hours_wed_to",
+                    "label": "Until",
+                    "name": "to",
+                    "type": "time_picker",
+                    "display_format": "H:i",
+                    "return_format": "H:i",
+                    "default_value": "20:00:00"
+                }
+            ]
+        },
+        {
+            "key": "field_kavi_hours_thu",
+            "label": "Thursday",
+            "name": "hours_thu",
+            "type": "group",
+            "layout": "table",
+            "sub_fields": [
+                {
+                    "key": "field_kavi_hours_thu_open",
+                    "label": "Open",
+                    "name": "open",
+                    "type": "true_false",
+                    "ui": 1,
+                    "default_value": 1
+                },
+                {
+                    "key": "field_kavi_hours_thu_from",
+                    "label": "From",
+                    "name": "from",
+                    "type": "time_picker",
+                    "display_format": "H:i",
+                    "return_format": "H:i",
+                    "default_value": "08:00:00"
+                },
+                {
+                    "key": "field_kavi_hours_thu_to",
+                    "label": "Until",
+                    "name": "to",
+                    "type": "time_picker",
+                    "display_format": "H:i",
+                    "return_format": "H:i",
+                    "default_value": "20:00:00"
+                }
+            ]
+        },
+        {
+            "key": "field_kavi_hours_fri",
+            "label": "Friday",
+            "name": "hours_fri",
+            "type": "group",
+            "layout": "table",
+            "sub_fields": [
+                {
+                    "key": "field_kavi_hours_fri_open",
+                    "label": "Open",
+                    "name": "open",
+                    "type": "true_false",
+                    "ui": 1,
+                    "default_value": 1
+                },
+                {
+                    "key": "field_kavi_hours_fri_from",
+                    "label": "From",
+                    "name": "from",
+                    "type": "time_picker",
+                    "display_format": "H:i",
+                    "return_format": "H:i",
+                    "default_value": "08:00:00"
+                },
+                {
+                    "key": "field_kavi_hours_fri_to",
+                    "label": "Until",
+                    "name": "to",
+                    "type": "time_picker",
+                    "display_format": "H:i",
+                    "return_format": "H:i",
+                    "default_value": "20:00:00"
+                }
+            ]
+        },
+        {
+            "key": "field_kavi_hours_sat",
+            "label": "Saturday",
+            "name": "hours_sat",
+            "type": "group",
+            "layout": "table",
+            "sub_fields": [
+                {
+                    "key": "field_kavi_hours_sat_open",
+                    "label": "Open",
+                    "name": "open",
+                    "type": "true_false",
+                    "ui": 1,
+                    "default_value": 1
+                },
+                {
+                    "key": "field_kavi_hours_sat_from",
+                    "label": "From",
+                    "name": "from",
+                    "type": "time_picker",
+                    "display_format": "H:i",
+                    "return_format": "H:i",
+                    "default_value": "08:00:00"
+                },
+                {
+                    "key": "field_kavi_hours_sat_to",
+                    "label": "Until",
+                    "name": "to",
+                    "type": "time_picker",
+                    "display_format": "H:i",
+                    "return_format": "H:i",
+                    "default_value": "20:00:00"
+                }
+            ]
+        },
+        {
+            "key": "field_kavi_hours_sun",
+            "label": "Sunday",
+            "name": "hours_sun",
+            "type": "group",
+            "layout": "table",
+            "sub_fields": [
+                {
+                    "key": "field_kavi_hours_sun_open",
+                    "label": "Open",
+                    "name": "open",
+                    "type": "true_false",
+                    "ui": 1,
+                    "default_value": 1
+                },
+                {
+                    "key": "field_kavi_hours_sun_from",
+                    "label": "From",
+                    "name": "from",
+                    "type": "time_picker",
+                    "display_format": "H:i",
+                    "return_format": "H:i",
+                    "default_value": "08:00:00"
+                },
+                {
+                    "key": "field_kavi_hours_sun_to",
+                    "label": "Until",
+                    "name": "to",
+                    "type": "time_picker",
+                    "display_format": "H:i",
+                    "return_format": "H:i",
+                    "default_value": "20:00:00"
+                }
+            ]
+        },
+        {
+            "key": "field_kavi_opt_breaks",
+            "label": "Breaks",
+            "name": "breaks",
+            "type": "repeater",
+            "layout": "table",
+            "button_label": "Add break",
+            "instructions": "For example lunch. No bookings are offered during a break.",
+            "sub_fields": [
+                {
+                    "key": "field_kavi_break_days",
+                    "label": "Days",
+                    "name": "days",
+                    "type": "checkbox",
+                    "choices": {
+                        "mon": "Monday",
+                        "tue": "Tuesday",
+                        "wed": "Wednesday",
+                        "thu": "Thursday",
+                        "fri": "Friday",
+                        "sat": "Saturday",
+                        "sun": "Sunday"
+                    },
+                    "layout": "horizontal",
+                    "return_format": "value"
+                },
+                {
+                    "key": "field_kavi_break_from",
+                    "label": "From",
+                    "name": "from",
+                    "type": "time_picker",
+                    "display_format": "H:i",
+                    "return_format": "H:i",
+                    "required": 1
+                },
+                {
+                    "key": "field_kavi_break_to",
+                    "label": "Until",
+                    "name": "to",
+                    "type": "time_picker",
+                    "display_format": "H:i",
+                    "return_format": "H:i",
+                    "required": 1
+                }
+            ]
+        },
+        {
+            "key": "field_kavi_opt_closed",
+            "label": "Holidays and closed days",
+            "name": "closed_dates",
+            "type": "repeater",
+            "layout": "table",
+            "button_label": "Add closed days",
+            "sub_fields": [
+                {
+                    "key": "field_kavi_closed_from",
+                    "label": "First day",
+                    "name": "from",
+                    "type": "date_picker",
+                    "display_format": "j F Y",
+                    "return_format": "Y-m-d",
+                    "first_day": 1,
+                    "required": 1
+                },
+                {
+                    "key": "field_kavi_closed_to",
+                    "label": "Last day",
+                    "name": "to",
+                    "type": "date_picker",
+                    "display_format": "j F Y",
+                    "return_format": "Y-m-d",
+                    "first_day": 1,
+                    "instructions": "Leave empty for one day."
+                },
+                {
+                    "key": "field_kavi_closed_reason",
+                    "label": "Reason (for you)",
+                    "name": "reason",
+                    "type": "text"
+                }
+            ]
+        },
+        {
+            "key": "field_kavi_set_tab_booking",
+            "label": "Booking rules",
+            "name": "",
+            "type": "tab",
+            "placement": "left"
+        },
+        {
+            "key": "field_kavi_opt_interval",
+            "label": "Offer a start time every",
+            "name": "interval",
+            "type": "select",
+            "choices": {
+                "5": "5 minutes",
+                "10": "10 minutes",
+                "15": "15 minutes",
+                "20": "20 minutes",
+                "30": "30 minutes",
+                "60": "60 minutes"
+            },
+            "default_value": "15",
+            "return_format": "value",
+            "wrapper": {
+                "width": "50",
+                "class": "",
+                "id": ""
+            }
+        },
+        {
+            "key": "field_kavi_opt_chairs",
+            "label": "Barbers working at the same time",
+            "name": "chairs",
+            "type": "number",
+            "default_value": 1,
+            "min": 1,
+            "max": 10,
+            "step": 1,
+            "wrapper": {
+                "width": "50",
+                "class": "",
+                "id": ""
+            },
+            "instructions": "With 2, two customers can book the same time."
+        },
+        {
+            "key": "field_kavi_opt_lead",
+            "label": "Shortest notice",
+            "name": "lead_minutes",
+            "type": "number",
+            "default_value": 60,
+            "min": 0,
+            "step": 5,
+            "append": "min",
+            "wrapper": {
+                "width": "50",
+                "class": "",
+                "id": ""
+            },
+            "instructions": "How long before the appointment someone can still book."
+        },
+        {
+            "key": "field_kavi_opt_ahead",
+            "label": "How far ahead people can book",
+            "name": "days_ahead",
+            "type": "number",
+            "default_value": 60,
+            "min": 7,
+            "max": 180,
+            "step": 1,
+            "append": "days",
+            "wrapper": {
+                "width": "50",
+                "class": "",
+                "id": ""
+            }
+        },
+        {
+            "key": "field_kavi_opt_cancel",
+            "label": "Online cancelling stops",
+            "name": "cancel_minutes",
+            "type": "number",
+            "default_value": 120,
+            "min": 0,
+            "step": 15,
+            "append": "min before",
+            "wrapper": {
+                "width": "50",
+                "class": "",
+                "id": ""
+            }
+        },
+        {
+            "key": "field_kavi_opt_auto",
+            "label": "Confirm bookings automatically",
+            "name": "auto_confirm",
+            "type": "true_false",
+            "ui": 1,
+            "default_value": 1,
+            "wrapper": {
+                "width": "50",
+                "class": "",
+                "id": ""
+            },
+            "instructions": "When off, each booking waits until you set it to Confirmed."
+        },
+        {
+            "key": "field_kavi_opt_notify",
+            "label": "Send new bookings and messages to",
+            "name": "notify_email",
+            "type": "email",
+            "instructions": "Leave empty to use the site admin email."
+        }
+    ],
+    "location": [
+        [
+            {
+                "param": "options_page",
+                "operator": "==",
+                "value": "kavi-settings"
+            }
+        ]
+    ],
+    "menu_order": 0,
+    "position": "normal",
+    "style": "seamless",
+    "label_placement": "top",
+    "instruction_placement": "label",
+    "hide_on_screen": "",
+    "active": true,
+    "description": "",
+    "show_in_rest": 0,
+    "modified": 1797533676
+}

@@ -1,0 +1,32 @@
+{
+    "key": "group_kavi_photo_type",
+    "title": "Portuguese",
+    "fields": [
+        {
+            "key": "field_kavi_type_name_pt",
+            "label": "Portuguese: name",
+            "name": "name_pt",
+            "type": "text",
+            "instructions": "Leave empty to show the English name."
+        }
+    ],
+    "location": [
+        [
+            {
+                "param": "taxonomy",
+                "operator": "==",
+                "value": "kavi_photo_type"
+            }
+        ]
+    ],
+    "menu_order": 0,
+    "position": "normal",
+    "style": "default",
+    "label_placement": "top",
+    "instruction_placement": "label",
+    "hide_on_screen": "",
+    "active": true,
+    "description": "",
+    "show_in_rest": 1,
+    "modified": 1797533676
+}

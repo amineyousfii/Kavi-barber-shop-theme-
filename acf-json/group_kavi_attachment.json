@@ -1,0 +1,32 @@
+{
+    "key": "group_kavi_attachment",
+    "title": "Portuguese",
+    "fields": [
+        {
+            "key": "field_kavi_alt_pt",
+            "label": "Portuguese: alternative text",
+            "name": "alt_pt",
+            "type": "text",
+            "instructions": ""
+        }
+    ],
+    "location": [
+        [
+            {
+                "param": "attachment",
+                "operator": "==",
+                "value": "all"
+            }
+        ]
+    ],
+    "menu_order": 0,
+    "position": "normal",
+    "style": "default",
+    "label_placement": "top",
+    "instruction_placement": "label",
+    "hide_on_screen": "",
+    "active": true,
+    "description": "",
+    "show_in_rest": 0,
+    "modified": 1797533676
+}

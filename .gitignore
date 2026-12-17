@@ -1,0 +1,12 @@
+# Passwords for this PC's WordPress: never upload.
+.env
+
+# Reference photos from the brief. The site does not use them.
+Reference/
+
+# Files Windows and editors make by themselves.
+Thumbs.db
+desktop.ini
+.DS_Store
+.vscode/
+.idea/
