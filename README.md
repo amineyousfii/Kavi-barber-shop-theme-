@@ -52,13 +52,5 @@ A custom WordPress theme for Kavi Kavi, a barber shop on Rua de Alcântara in Li
 | `assets/css/main.css` | All the styles |
 | `assets/js/` | Booking, gallery, forms, motion and the 3D scenes |
 
-## Editing the Portuguese version
 
-- **Page content** (titles, banners, slides, services, captions) has a "Portuguese:" field next to each English field in the admin. If one is left empty, the English text is shown.
-- **Fixed text** in the theme (buttons, labels, error messages, emails) is translated in `inc/lang/pt.php`. Each English sentence is followed by its Portuguese version.
 
-## Not in this repository
-
-Page text, photos, services, prices and bookings are stored in WordPress's database and uploads folder, not in the theme. To move the site to a host, move those as well, for example with a migration plugin.
-
-Booking emails are sent with WordPress's own mail. On a live host, set up SMTP sending so they reach customers' inboxes.
